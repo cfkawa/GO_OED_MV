@@ -1,0 +1,5 @@
+# Versions used to produce the results in the paper (Python 3.11.8).
+numpy==2.3.5
+scipy==1.16.3
+torch==2.5.1
+matplotlib==3.10.7
