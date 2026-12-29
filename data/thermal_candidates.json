@@ -1,0 +1,42 @@
+{
+ "model": "thermal",
+ "description": "Nine learning designs (slab thickness L in m, measurement time t in s). Thicknesses 2, 10 and 50 mm, each measured at 1/4, 1 and 4 times its nominal cooling time tau0(L) = c_v L / (h + k/L), evaluated at the prior location (k, c_v) = (0.06187, 402250) with h = 55; times rounded to 0.01 s. Ordered by thickness, then time.",
+ "designs": [
+  [
+   0.002,
+   2.34
+  ],
+  [
+   0.002,
+   9.36
+  ],
+  [
+   0.002,
+   37.45
+  ],
+  [
+   0.01,
+   16.44
+  ],
+  [
+   0.01,
+   65.74
+  ],
+  [
+   0.01,
+   262.96
+  ],
+  [
+   0.05,
+   89.41
+  ],
+  [
+   0.05,
+   357.64
+  ],
+  [
+   0.05,
+   1430.54
+  ]
+ ]
+}
