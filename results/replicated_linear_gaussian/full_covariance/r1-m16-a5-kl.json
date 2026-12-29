@@ -1,0 +1,77 @@
+{
+  "rep": 1,
+  "m": 16,
+  "angle_index": 5,
+  "angle": 0.9817477042468103,
+  "metric": "kl",
+  "seed": 831908,
+  "settings": {
+    "base_seed": 731905,
+    "n_train": 65536,
+    "n_tune": 4096,
+    "n_eval": 65536,
+    "n_marginal": 16384,
+    "ba": {
+      "components": 12,
+      "hidden": 32,
+      "epochs": 400,
+      "batch_size": 512,
+      "lr": 0.002,
+      "min_std": 0.001,
+      "threads": 1,
+      "patience": 60
+    },
+    "ba_seed": 1906395834,
+    "train_dtype": "torch.float32"
+  },
+  "exact": 0.28868725846496457,
+  "full_covariance_ba": {
+    "estimate": {
+      "mean": 0.25193269746083713,
+      "se": 0.002676094270651428,
+      "n": 65536,
+      "minimum": -7.005091811523972,
+      "maximum": 26.044392877661345,
+      "quantiles": {
+        "0.001": -3.0197760306034254,
+        "0.01": -1.6816691079368955,
+        "0.5": 0.24435245909505232,
+        "0.99": 2.462833229809962,
+        "0.999": 3.864106425425807
+      }
+    },
+    "estimate_exact_marginal": {
+      "mean": 0.2512896784394007,
+      "se": 0.0026325336777031313,
+      "n": 65536,
+      "minimum": -7.042198086211716,
+      "maximum": 6.292666429337672,
+      "quantiles": {
+        "0.001": -3.021881601275659,
+        "0.01": -1.6824951664780854,
+        "0.5": 0.24441554454263814,
+        "0.99": 2.4624107722749056,
+        "0.999": 3.859757830942062
+      }
+    },
+    "gap": {
+      "mean": 0.03742826523948893,
+      "se": 0.0010267839338664172,
+      "n": 65536,
+      "minimum": -2.6928918485235105,
+      "maximum": 4.451174937133894,
+      "quantiles": {
+        "0.001": -1.2378236745614826,
+        "0.01": -0.6920065791348969,
+        "0.5": 0.04964558840206357,
+        "0.99": 0.6821875059086291,
+        "0.999": 1.3379010891777776
+      }
+    },
+    "epochs_completed": 87,
+    "selected_epoch": 27,
+    "best_tune_nll": 7.963816165924072,
+    "seconds": 551.7102481659967
+  },
+  "note": "Stored result of the original computation with identical settings (not rerun for this release, about 125 CPU hours in total); the m = 1 and m = 4 jobs were rerun with this code and match their stored values exactly."
+}

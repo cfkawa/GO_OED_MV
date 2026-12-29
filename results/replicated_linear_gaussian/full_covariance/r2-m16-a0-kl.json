@@ -1,0 +1,77 @@
+{
+  "rep": 2,
+  "m": 16,
+  "angle_index": 0,
+  "angle": 0.0,
+  "metric": "kl",
+  "seed": 931911,
+  "settings": {
+    "base_seed": 731905,
+    "n_train": 65536,
+    "n_tune": 4096,
+    "n_eval": 65536,
+    "n_marginal": 16384,
+    "ba": {
+      "components": 12,
+      "hidden": 32,
+      "epochs": 400,
+      "batch_size": 512,
+      "lr": 0.002,
+      "min_std": 0.001,
+      "threads": 1,
+      "patience": 60
+    },
+    "ba_seed": 1166146557,
+    "train_dtype": "torch.float32"
+  },
+  "exact": 0.7478032198674847,
+  "full_covariance_ba": {
+    "estimate": {
+      "mean": 0.7136181622980349,
+      "se": 0.003654188355360187,
+      "n": 65536,
+      "minimum": -7.2835197667647495,
+      "maximum": 40.53961452869819,
+      "quantiles": {
+        "0.001": -3.9514752621270945,
+        "0.01": -2.0353626206243556,
+        "0.5": 0.7234257256940424,
+        "0.99": 3.5067870610007894,
+        "0.999": 5.338432044945865
+      }
+    },
+    "estimate_exact_marginal": {
+      "mean": 0.7127900747518556,
+      "se": 0.0035866587846376335,
+      "n": 65536,
+      "minimum": -7.283519765826517,
+      "maximum": 7.083262367336061,
+      "quantiles": {
+        "0.001": -3.951475262944512,
+        "0.01": -2.035362619613829,
+        "0.5": 0.7234257274050631,
+        "0.99": 3.5081491221972527,
+        "0.999": 5.346091477777754
+      }
+    },
+    "gap": {
+      "mean": 0.03807404363221855,
+      "se": 0.0010575443251649094,
+      "n": 65536,
+      "minimum": -3.2899512106707007,
+      "maximum": 5.088696925637967,
+      "quantiles": {
+        "0.001": -1.2146059284465265,
+        "0.01": -0.6468927437497995,
+        "0.5": 0.03291442334282957,
+        "0.99": 0.7387037916319559,
+        "0.999": 1.4420859818725937
+      }
+    },
+    "epochs_completed": 119,
+    "selected_epoch": 59,
+    "best_tune_nll": 4.639111518859863,
+    "seconds": 557.4179598329938
+  },
+  "note": "Stored result of the original computation with identical settings (not rerun for this release, about 125 CPU hours in total); the m = 1 and m = 4 jobs were rerun with this code and match their stored values exactly."
+}

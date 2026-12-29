@@ -1,0 +1,77 @@
+{
+  "rep": 0,
+  "m": 64,
+  "angle_index": 4,
+  "angle": 0.7853981633974483,
+  "metric": "kl",
+  "seed": 731905,
+  "settings": {
+    "base_seed": 731905,
+    "n_train": 65536,
+    "n_tune": 4096,
+    "n_eval": 65536,
+    "n_marginal": 16384,
+    "ba": {
+      "components": 12,
+      "hidden": 32,
+      "epochs": 400,
+      "batch_size": 512,
+      "lr": 0.002,
+      "min_std": 0.001,
+      "threads": 1,
+      "patience": 60
+    },
+    "ba_seed": 1190511022,
+    "train_dtype": "torch.float32"
+  },
+  "exact": 0.6055018496449673,
+  "full_covariance_ba": {
+    "estimate": {
+      "mean": 0.37680843153099775,
+      "se": 0.004039415222178359,
+      "n": 65536,
+      "minimum": -8.270412610474555,
+      "maximum": 38.89968624183659,
+      "quantiles": {
+        "0.001": -4.719018810077254,
+        "0.01": -2.683658430248143,
+        "0.5": 0.4150431291777137,
+        "0.99": 3.007162490508855,
+        "0.999": 4.499761416095245
+      }
+    },
+    "estimate_exact_marginal": {
+      "mean": 0.3757780005461743,
+      "se": 0.003992262845940325,
+      "n": 65536,
+      "minimum": -8.274697986042785,
+      "maximum": 6.854629055962565,
+      "quantiles": {
+        "0.001": -4.721226804770884,
+        "0.01": -2.6816621701274195,
+        "0.5": 0.41448352898124163,
+        "0.99": 3.001473966339354,
+        "0.999": 4.4518896963978305
+      }
+    },
+    "gap": {
+      "mean": 0.22817795743321828,
+      "se": 0.0026531017115663065,
+      "n": 65536,
+      "minimum": -5.086631940611632,
+      "maximum": 10.961464676613105,
+      "quantiles": {
+        "0.001": -2.176373540734736,
+        "0.01": -1.3304445077603964,
+        "0.5": 0.2015959971752519,
+        "0.99": 2.1393406067199523,
+        "0.999": 3.9757950517263994
+      }
+    },
+    "epochs_completed": 80,
+    "selected_epoch": 20,
+    "best_tune_nll": 22.04155158996582,
+    "seconds": 5619.4175143750035
+  },
+  "note": "Stored result of the original computation with identical settings (not rerun for this release, about 125 CPU hours in total); the m = 1 and m = 4 jobs were rerun with this code and match their stored values exactly."
+}

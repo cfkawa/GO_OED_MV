@@ -1,0 +1,77 @@
+{
+  "rep": 1,
+  "m": 16,
+  "angle_index": 7,
+  "angle": 1.3744467859455345,
+  "metric": "signed",
+  "seed": 831908,
+  "settings": {
+    "base_seed": 731905,
+    "n_train": 65536,
+    "n_tune": 4096,
+    "n_eval": 65536,
+    "n_marginal": 16384,
+    "ba": {
+      "components": 12,
+      "hidden": 32,
+      "epochs": 400,
+      "batch_size": 512,
+      "lr": 0.002,
+      "min_std": 0.001,
+      "threads": 1,
+      "patience": 60
+    },
+    "ba_seed": 1908195421,
+    "train_dtype": "torch.float32"
+  },
+  "exact": 0.15745822505812976,
+  "full_covariance_ba": {
+    "estimate": {
+      "mean": 0.11888474010240882,
+      "se": 0.0023528239244865706,
+      "n": 65536,
+      "minimum": -6.035883955427314,
+      "maximum": 55.151721842448524,
+      "quantiles": {
+        "0.001": -2.8581997292009307,
+        "0.01": -1.5919435860113127,
+        "0.5": 0.12195596691177091,
+        "0.99": 1.6889583169944775,
+        "0.999": 2.7030816325445888
+      }
+    },
+    "estimate_exact_marginal": {
+      "mean": 0.11794342557000201,
+      "se": 0.0021971827101519774,
+      "n": 65536,
+      "minimum": -6.034912214476819,
+      "maximum": 4.638367738973701,
+      "quantiles": {
+        "0.001": -2.863153272911633,
+        "0.01": -1.5915914003083091,
+        "0.5": 0.12180675870372104,
+        "0.99": 1.6849118674053525,
+        "0.999": 2.6838721695674503
+      }
+    },
+    "gap": {
+      "mean": 0.04030723055653826,
+      "se": 0.0010935608117150386,
+      "n": 65536,
+      "minimum": -2.6942471029384,
+      "maximum": 4.659928324274301,
+      "quantiles": {
+        "0.001": -1.1395420810430181,
+        "0.01": -0.6744149355914212,
+        "0.5": 0.03515167642973749,
+        "0.99": 0.7950905082299069,
+        "0.999": 1.5001180740896582
+      }
+    },
+    "epochs_completed": 74,
+    "selected_epoch": 14,
+    "best_tune_nll": 9.605595588684082,
+    "seconds": 346.844469041971
+  },
+  "note": "Stored result of the original computation with identical settings (not rerun for this release, about 125 CPU hours in total); the m = 1 and m = 4 jobs were rerun with this code and match their stored values exactly."
+}

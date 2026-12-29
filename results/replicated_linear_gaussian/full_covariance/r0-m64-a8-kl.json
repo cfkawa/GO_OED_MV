@@ -1,0 +1,77 @@
+{
+  "rep": 0,
+  "m": 64,
+  "angle_index": 8,
+  "angle": 1.5707963267948966,
+  "metric": "kl",
+  "seed": 731905,
+  "settings": {
+    "base_seed": 731905,
+    "n_train": 65536,
+    "n_tune": 4096,
+    "n_eval": 65536,
+    "n_marginal": 16384,
+    "ba": {
+      "components": 12,
+      "hidden": 32,
+      "epochs": 400,
+      "batch_size": 512,
+      "lr": 0.002,
+      "min_std": 0.001,
+      "threads": 1,
+      "patience": 60
+    },
+    "ba_seed": 857463053,
+    "train_dtype": "torch.float32"
+  },
+  "exact": 0.002418431047121902,
+  "full_covariance_ba": {
+    "estimate": {
+      "mean": -0.1676453338522251,
+      "se": 0.002229776327924669,
+      "n": 65536,
+      "minimum": -8.137677938476251,
+      "maximum": 14.983409747462591,
+      "quantiles": {
+        "0.001": -2.7564041348760524,
+        "0.01": -1.6073449103008506,
+        "0.5": -0.16951239362699155,
+        "0.99": 1.2241171833020168,
+        "0.999": 2.0399128419086825
+      }
+    },
+    "estimate_exact_marginal": {
+      "mean": -0.1682448635596161,
+      "se": 0.002220848287455282,
+      "n": 65536,
+      "minimum": -8.13666953830112,
+      "maximum": 4.132292541325437,
+      "quantiles": {
+        "0.001": -2.755439059973876,
+        "0.01": -1.6097007673551527,
+        "0.5": -0.16966486539174142,
+        "0.99": 1.2237804290891459,
+        "0.999": 2.0146524168755984
+      }
+    },
+    "gap": {
+      "mean": 0.1705430463318406,
+      "se": 0.002212273720735049,
+      "n": 65536,
+      "minimum": -3.7627829642612127,
+      "maximum": 7.6914781265679295,
+      "quantiles": {
+        "0.001": -1.9689658795270284,
+        "0.01": -1.2229269183207399,
+        "0.5": 0.17216718277232967,
+        "0.99": 1.6119142682938354,
+        "0.999": 2.771412467867769
+      }
+    },
+    "epochs_completed": 74,
+    "selected_epoch": 14,
+    "best_tune_nll": 33.72765922546387,
+    "seconds": 5325.826303167036
+  },
+  "note": "Stored result of the original computation with identical settings (not rerun for this release, about 125 CPU hours in total); the m = 1 and m = 4 jobs were rerun with this code and match their stored values exactly."
+}
