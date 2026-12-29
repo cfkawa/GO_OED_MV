@@ -1,0 +1,2440 @@
+{
+  "repetition": 2,
+  "seed": 12173293,
+  "marginal_seed": 1693284473,
+  "targets": [
+    "kl_0",
+    "kl_20",
+    "kl_50",
+    "predictive"
+  ],
+  "references": {
+    "kl_0": [
+      869.4775968872025,
+      10.0
+    ],
+    "kl_20": [
+      889.4775968872025,
+      10.0
+    ],
+    "kl_50": [
+      919.4775968872025,
+      10.0
+    ]
+  },
+  "settings": {
+    "seed": 11973287,
+    "reference_mean_shifts": [
+      0.0,
+      20.0,
+      50.0
+    ],
+    "reference_sd": 10.0,
+    "banks": {
+      "train": 65536,
+      "tune": 4096,
+      "evaluation": 32768
+    },
+    "n_train": 65536,
+    "n_marginal": 16384,
+    "k_grid": [
+      128,
+      512,
+      2048
+    ],
+    "k_extension": [
+      4096,
+      8192
+    ],
+    "extend_to_bank": true,
+    "alpha_grid": [
+      1e-06,
+      0.0001,
+      0.001,
+      0.01,
+      0.05
+    ],
+    "quick": false
+  },
+  "rows": [
+    {
+      "design_index": 0,
+      "design": [
+        0.002,
+        2.34
+      ],
+      "estimates": {
+        "kl_0": {
+          "kernel_mixture": {
+            "mean": 0.04498905631332955,
+            "se": 0.0017858844274102582,
+            "n": 32768,
+            "minimum": -3.659695028356115,
+            "maximum": 4.257581058185172,
+            "quantiles": {
+              "0.001": -1.3735084443331347,
+              "0.01": -0.8966387484134292,
+              "0.5": 0.07055572479280703,
+              "0.99": 0.8468587004627481,
+              "0.999": 1.7896931101200593
+            }
+          },
+          "tuning": {
+            "selected_k": 512,
+            "k_trials": [
+              {
+                "k": 128,
+                "tuning_log_likelihood": -4.407797228044559
+              },
+              {
+                "k": 512,
+                "tuning_log_likelihood": -4.400778357350909
+              },
+              {
+                "k": 2048,
+                "tuning_log_likelihood": -4.40084706387013
+              }
+            ],
+            "k_at_grid_end": false,
+            "n_train": 65536,
+            "selected_alpha": 0.01,
+            "alpha_trials": [
+              {
+                "alpha": 1e-06,
+                "tuning_log_likelihood": -4.400778354532283
+              },
+              {
+                "alpha": 0.0001,
+                "tuning_log_likelihood": -4.400778076282334
+              },
+              {
+                "alpha": 0.001,
+                "tuning_log_likelihood": -4.400775618758386
+              },
+              {
+                "alpha": 0.01,
+                "tuning_log_likelihood": -4.400758096512753
+              },
+              {
+                "alpha": 0.05,
+                "tuning_log_likelihood": -4.400827343015966
+              }
+            ]
+          }
+        },
+        "kl_20": {
+          "kernel_mixture": {
+            "mean": 0.06823897044273805,
+            "se": 0.0019809445019290084,
+            "n": 32768,
+            "minimum": -3.036968546484607,
+            "maximum": 2.812646108576586,
+            "quantiles": {
+              "0.001": -1.6473626464253548,
+              "0.01": -1.0006938806569918,
+              "0.5": 0.09564942306070501,
+              "0.99": 0.8757066424028356,
+              "0.999": 1.3403493071288217
+            }
+          },
+          "tuning": {
+            "selected_k": 2048,
+            "k_trials": [
+              {
+                "k": 128,
+                "tuning_log_likelihood": -4.395928967354593
+              },
+              {
+                "k": 512,
+                "tuning_log_likelihood": -4.382415724746837
+              },
+              {
+                "k": 2048,
+                "tuning_log_likelihood": -4.381875885493404
+              },
+              {
+                "k": 4096,
+                "tuning_log_likelihood": -4.381924462181533
+              },
+              {
+                "k": 8192,
+                "tuning_log_likelihood": -4.382357257236526
+              }
+            ],
+            "k_at_grid_end": false,
+            "n_train": 65536,
+            "selected_alpha": 1e-06,
+            "alpha_trials": [
+              {
+                "alpha": 1e-06,
+                "tuning_log_likelihood": -4.38187588705786
+              },
+              {
+                "alpha": 0.0001,
+                "tuning_log_likelihood": -4.381876043014907
+              },
+              {
+                "alpha": 0.001,
+                "tuning_log_likelihood": -4.381877558392688
+              },
+              {
+                "alpha": 0.01,
+                "tuning_log_likelihood": -4.381902262871906
+              },
+              {
+                "alpha": 0.05,
+                "tuning_log_likelihood": -4.382210545191427
+              }
+            ]
+          }
+        },
+        "kl_50": {
+          "kernel_mixture": {
+            "mean": 0.09738829575146472,
+            "se": 0.002221437777828588,
+            "n": 32768,
+            "minimum": -2.855249529672615,
+            "maximum": 1.176242191262686,
+            "quantiles": {
+              "0.001": -2.018699977646872,
+              "0.01": -1.049770853342959,
+              "0.5": 0.12617863300409682,
+              "0.99": 1.0347690327552022,
+              "0.999": 1.1136400167614178
+            }
+          },
+          "tuning": {
+            "selected_k": 8192,
+            "k_trials": [
+              {
+                "k": 128,
+                "tuning_log_likelihood": -4.3785245728844355
+              },
+              {
+                "k": 512,
+                "tuning_log_likelihood": -4.363618642568794
+              },
+              {
+                "k": 2048,
+                "tuning_log_likelihood": -4.358232711000358
+              },
+              {
+                "k": 4096,
+                "tuning_log_likelihood": -4.357548289733177
+              },
+              {
+                "k": 8192,
+                "tuning_log_likelihood": -4.356764939683755
+              },
+              {
+                "k": 65536,
+                "tuning_log_likelihood": -4.403697039137327
+              }
+            ],
+            "k_at_grid_end": false,
+            "n_train": 65536,
+            "selected_alpha": 1e-06,
+            "alpha_trials": [
+              {
+                "alpha": 1e-06,
+                "tuning_log_likelihood": -4.356764950062162
+              },
+              {
+                "alpha": 0.0001,
+                "tuning_log_likelihood": -4.356765979038871
+              },
+              {
+                "alpha": 0.001,
+                "tuning_log_likelihood": -4.356775470592706
+              },
+              {
+                "alpha": 0.01,
+                "tuning_log_likelihood": -4.3568836830269495
+              },
+              {
+                "alpha": 0.05,
+                "tuning_log_likelihood": -4.357630542641173
+              }
+            ]
+          }
+        },
+        "predictive": {
+          "kernel_mixture": {
+            "mean": 0.1320850377881679,
+            "se": 0.0027141358743951478,
+            "n": 32768,
+            "minimum": -4.080971763247799,
+            "maximum": 3.758378565115537,
+            "quantiles": {
+              "0.001": -2.2194239326913956,
+              "0.01": -1.214713389442548,
+              "0.5": 0.1460202432572173,
+              "0.99": 1.6566803505070833,
+              "0.999": 3.0364876013383193
+            }
+          },
+          "tuning": {
+            "selected_k": 2048,
+            "k_trials": [
+              {
+                "k": 128,
+                "tuning_log_likelihood": -4.32485772380127
+              },
+              {
+                "k": 512,
+                "tuning_log_likelihood": -4.3194609565645194
+              },
+              {
+                "k": 2048,
+                "tuning_log_likelihood": -4.31862997405956
+              },
+              {
+                "k": 4096,
+                "tuning_log_likelihood": -4.319313657858944
+              },
+              {
+                "k": 8192,
+                "tuning_log_likelihood": -4.321432294945794
+              }
+            ],
+            "k_at_grid_end": false,
+            "n_train": 65536,
+            "selected_alpha": 1e-06,
+            "alpha_trials": [
+              {
+                "alpha": 1e-06,
+                "tuning_log_likelihood": -4.318629990665011
+              },
+              {
+                "alpha": 0.0001,
+                "tuning_log_likelihood": -4.318631636765912
+              },
+              {
+                "alpha": 0.001,
+                "tuning_log_likelihood": -4.318646796916115
+              },
+              {
+                "alpha": 0.01,
+                "tuning_log_likelihood": -4.318817141433874
+              },
+              {
+                "alpha": 0.05,
+                "tuning_log_likelihood": -4.319934573728771
+              }
+            ]
+          }
+        }
+      },
+      "seconds": 55.766424458000984
+    },
+    {
+      "design_index": 1,
+      "design": [
+        0.002,
+        9.36
+      ],
+      "estimates": {
+        "kl_0": {
+          "kernel_mixture": {
+            "mean": 0.06107769671353626,
+            "se": 0.0019853520483790925,
+            "n": 32768,
+            "minimum": -6.196900698334311,
+            "maximum": 3.469536139114881,
+            "quantiles": {
+              "0.001": -1.5618276034105298,
+              "0.01": -1.0108361350592454,
+              "0.5": 0.0976925945554945,
+              "0.99": 0.9622902041881064,
+              "0.999": 1.7664214098605882
+            }
+          },
+          "tuning": {
+            "selected_k": 2048,
+            "k_trials": [
+              {
+                "k": 128,
+                "tuning_log_likelihood": -4.944588553766006
+              },
+              {
+                "k": 512,
+                "tuning_log_likelihood": -4.923006837069362
+              },
+              {
+                "k": 2048,
+                "tuning_log_likelihood": -4.921328347999015
+              },
+              {
+                "k": 4096,
+                "tuning_log_likelihood": -4.921603490249533
+              },
+              {
+                "k": 8192,
+                "tuning_log_likelihood": -4.922560929558031
+              }
+            ],
+            "k_at_grid_end": false,
+            "n_train": 65536,
+            "selected_alpha": 1e-06,
+            "alpha_trials": [
+              {
+                "alpha": 1e-06,
+                "tuning_log_likelihood": -4.9213283520431705
+              },
+              {
+                "alpha": 0.0001,
+                "tuning_log_likelihood": -4.921328753413157
+              },
+              {
+                "alpha": 0.001,
+                "tuning_log_likelihood": -4.921332492777413
+              },
+              {
+                "alpha": 0.01,
+                "tuning_log_likelihood": -4.921378719863905
+              },
+              {
+                "alpha": 0.05,
+                "tuning_log_likelihood": -4.9217659501701
+              }
+            ]
+          }
+        },
+        "kl_20": {
+          "kernel_mixture": {
+            "mean": 0.08751130973814855,
+            "se": 0.0021281007811329985,
+            "n": 32768,
+            "minimum": -2.0282925150957594,
+            "maximum": 2.0559156958794524,
+            "quantiles": {
+              "0.001": -1.7686883888277543,
+              "0.01": -1.0365498684738055,
+              "0.5": 0.12412499241140029,
+              "0.99": 0.9458197094109979,
+              "0.999": 1.16790675706705
+            }
+          },
+          "tuning": {
+            "selected_k": 8192,
+            "k_trials": [
+              {
+                "k": 128,
+                "tuning_log_likelihood": -4.933773581433845
+              },
+              {
+                "k": 512,
+                "tuning_log_likelihood": -4.901932460079312
+              },
+              {
+                "k": 2048,
+                "tuning_log_likelihood": -4.899879614014325
+              },
+              {
+                "k": 4096,
+                "tuning_log_likelihood": -4.899204963084143
+              },
+              {
+                "k": 8192,
+                "tuning_log_likelihood": -4.898968683426818
+              },
+              {
+                "k": 65536,
+                "tuning_log_likelihood": -4.9466273241847585
+              }
+            ],
+            "k_at_grid_end": false,
+            "n_train": 65536,
+            "selected_alpha": 1e-06,
+            "alpha_trials": [
+              {
+                "alpha": 1e-06,
+                "tuning_log_likelihood": -4.898968694127451
+              },
+              {
+                "alpha": 0.0001,
+                "tuning_log_likelihood": -4.898969754827171
+              },
+              {
+                "alpha": 0.001,
+                "tuning_log_likelihood": -4.89897951879407
+              },
+              {
+                "alpha": 0.01,
+                "tuning_log_likelihood": -4.899088986437102
+              },
+              {
+                "alpha": 0.05,
+                "tuning_log_likelihood": -4.89981808198349
+              }
+            ]
+          }
+        },
+        "kl_50": {
+          "kernel_mixture": {
+            "mean": 0.12169261647393223,
+            "se": 0.002434487920906452,
+            "n": 32768,
+            "minimum": -3.392059174624354,
+            "maximum": 1.2506224098777254,
+            "quantiles": {
+              "0.001": -2.179079460571272,
+              "0.01": -1.116332951565308,
+              "0.5": 0.16087030535475488,
+              "0.99": 1.108333119952091,
+              "0.999": 1.1887820565888103
+            }
+          },
+          "tuning": {
+            "selected_k": 8192,
+            "k_trials": [
+              {
+                "k": 128,
+                "tuning_log_likelihood": -4.923424099948814
+              },
+              {
+                "k": 512,
+                "tuning_log_likelihood": -4.882866421741031
+              },
+              {
+                "k": 2048,
+                "tuning_log_likelihood": -4.871153971681391
+              },
+              {
+                "k": 4096,
+                "tuning_log_likelihood": -4.869938940377013
+              },
+              {
+                "k": 8192,
+                "tuning_log_likelihood": -4.868738606745785
+              },
+              {
+                "k": 65536,
+                "tuning_log_likelihood": -4.930091750300297
+              }
+            ],
+            "k_at_grid_end": false,
+            "n_train": 65536,
+            "selected_alpha": 1e-06,
+            "alpha_trials": [
+              {
+                "alpha": 1e-06,
+                "tuning_log_likelihood": -4.868738622137327
+              },
+              {
+                "alpha": 0.0001,
+                "tuning_log_likelihood": -4.868740148126788
+              },
+              {
+                "alpha": 0.001,
+                "tuning_log_likelihood": -4.868754222202235
+              },
+              {
+                "alpha": 0.01,
+                "tuning_log_likelihood": -4.868914203144065
+              },
+              {
+                "alpha": 0.05,
+                "tuning_log_likelihood": -4.869991039035738
+              }
+            ]
+          }
+        },
+        "predictive": {
+          "kernel_mixture": {
+            "mean": 0.16177448989240317,
+            "se": 0.002954606687999257,
+            "n": 32768,
+            "minimum": -5.161394425306543,
+            "maximum": 3.9166732448860477,
+            "quantiles": {
+              "0.001": -2.4980334564671813,
+              "0.01": -1.2688010940321763,
+              "0.5": 0.1822600583399634,
+              "0.99": 1.7708695838500939,
+              "0.999": 3.1215330233289857
+            }
+          },
+          "tuning": {
+            "selected_k": 2048,
+            "k_trials": [
+              {
+                "k": 128,
+                "tuning_log_likelihood": -4.842963188636502
+              },
+              {
+                "k": 512,
+                "tuning_log_likelihood": -4.8277547619730585
+              },
+              {
+                "k": 2048,
+                "tuning_log_likelihood": -4.825263048388491
+              },
+              {
+                "k": 4096,
+                "tuning_log_likelihood": -4.825716300506141
+              },
+              {
+                "k": 8192,
+                "tuning_log_likelihood": -4.828170715922173
+              }
+            ],
+            "k_at_grid_end": false,
+            "n_train": 65536,
+            "selected_alpha": 1e-06,
+            "alpha_trials": [
+              {
+                "alpha": 1e-06,
+                "tuning_log_likelihood": -4.825263060359559
+              },
+              {
+                "alpha": 0.0001,
+                "tuning_log_likelihood": -4.8252642497334115
+              },
+              {
+                "alpha": 0.001,
+                "tuning_log_likelihood": -4.825275444295823
+              },
+              {
+                "alpha": 0.01,
+                "tuning_log_likelihood": -4.825422760607212
+              },
+              {
+                "alpha": 0.05,
+                "tuning_log_likelihood": -4.826682236925205
+              }
+            ]
+          }
+        }
+      },
+      "seconds": 98.52597412499745
+    },
+    {
+      "design_index": 2,
+      "design": [
+        0.002,
+        37.45
+      ],
+      "estimates": {
+        "kl_0": {
+          "kernel_mixture": {
+            "mean": 0.016054478192871625,
+            "se": 0.0010361750708983881,
+            "n": 32768,
+            "minimum": -1.6224393733777411,
+            "maximum": 1.7967331513318445,
+            "quantiles": {
+              "0.001": -0.7073291811092909,
+              "0.01": -0.515063181868239,
+              "0.5": 0.024014121154380064,
+              "0.99": 0.5875282856530224,
+              "0.999": 1.0107615813938842
+            }
+          },
+          "tuning": {
+            "selected_k": 512,
+            "k_trials": [
+              {
+                "k": 128,
+                "tuning_log_likelihood": -3.8933750457272653
+              },
+              {
+                "k": 512,
+                "tuning_log_likelihood": -3.892166835124108
+              },
+              {
+                "k": 2048,
+                "tuning_log_likelihood": -3.8924759277894334
+              }
+            ],
+            "k_at_grid_end": false,
+            "n_train": 65536,
+            "selected_alpha": 1e-06,
+            "alpha_trials": [
+              {
+                "alpha": 1e-06,
+                "tuning_log_likelihood": -3.892166836762809
+              },
+              {
+                "alpha": 0.0001,
+                "tuning_log_likelihood": -3.8921669991664434
+              },
+              {
+                "alpha": 0.001,
+                "tuning_log_likelihood": -3.8921684912064225
+              },
+              {
+                "alpha": 0.01,
+                "tuning_log_likelihood": -3.8921849598268095
+              },
+              {
+                "alpha": 0.05,
+                "tuning_log_likelihood": -3.892291999651789
+              }
+            ]
+          }
+        },
+        "kl_20": {
+          "kernel_mixture": {
+            "mean": 0.02462290185405312,
+            "se": 0.0011995251097235253,
+            "n": 32768,
+            "minimum": -1.0650214254944803,
+            "maximum": 1.1070837684092742,
+            "quantiles": {
+              "0.001": -0.8172945482250332,
+              "0.01": -0.61736097645533,
+              "0.5": 0.030373863616376173,
+              "0.99": 0.624741413913926,
+              "0.999": 0.9483414612682968
+            }
+          },
+          "tuning": {
+            "selected_k": 8192,
+            "k_trials": [
+              {
+                "k": 128,
+                "tuning_log_likelihood": -3.8877047796685944
+              },
+              {
+                "k": 512,
+                "tuning_log_likelihood": -3.8859192639612683
+              },
+              {
+                "k": 2048,
+                "tuning_log_likelihood": -3.885430727160579
+              },
+              {
+                "k": 4096,
+                "tuning_log_likelihood": -3.8852698843242424
+              },
+              {
+                "k": 8192,
+                "tuning_log_likelihood": -3.8850690846020233
+              },
+              {
+                "k": 65536,
+                "tuning_log_likelihood": -3.8966630412373906
+              }
+            ],
+            "k_at_grid_end": false,
+            "n_train": 65536,
+            "selected_alpha": 1e-06,
+            "alpha_trials": [
+              {
+                "alpha": 1e-06,
+                "tuning_log_likelihood": -3.8850690863957844
+              },
+              {
+                "alpha": 0.0001,
+                "tuning_log_likelihood": -3.8850692642364004
+              },
+              {
+                "alpha": 0.001,
+                "tuning_log_likelihood": -3.8850709044205316
+              },
+              {
+                "alpha": 0.01,
+                "tuning_log_likelihood": -3.8850896249705142
+              },
+              {
+                "alpha": 0.05,
+                "tuning_log_likelihood": -3.8852232792641135
+              }
+            ]
+          }
+        },
+        "kl_50": {
+          "kernel_mixture": {
+            "mean": 0.03332733441513645,
+            "se": 0.0013902462108282179,
+            "n": 32768,
+            "minimum": -1.465689018571183,
+            "maximum": 1.3684691486901768,
+            "quantiles": {
+              "0.001": -1.112108861452463,
+              "0.01": -0.7165327254914104,
+              "0.5": 0.03802304874668638,
+              "0.99": 0.7007814548516985,
+              "0.999": 1.0629904703738111
+            }
+          },
+          "tuning": {
+            "selected_k": 4096,
+            "k_trials": [
+              {
+                "k": 128,
+                "tuning_log_likelihood": -3.880257005103345
+              },
+              {
+                "k": 512,
+                "tuning_log_likelihood": -3.87873547688206
+              },
+              {
+                "k": 2048,
+                "tuning_log_likelihood": -3.8778390826655382
+              },
+              {
+                "k": 4096,
+                "tuning_log_likelihood": -3.8776338961053756
+              },
+              {
+                "k": 8192,
+                "tuning_log_likelihood": -3.8776471906561305
+              }
+            ],
+            "k_at_grid_end": false,
+            "n_train": 65536,
+            "selected_alpha": 0.01,
+            "alpha_trials": [
+              {
+                "alpha": 1e-06,
+                "tuning_log_likelihood": -3.877633895553241
+              },
+              {
+                "alpha": 0.0001,
+                "tuning_log_likelihood": -3.8776338412960274
+              },
+              {
+                "alpha": 0.001,
+                "tuning_log_likelihood": -3.8776333847329396
+              },
+              {
+                "alpha": 0.01,
+                "tuning_log_likelihood": -3.8776324357762895
+              },
+              {
+                "alpha": 0.05,
+                "tuning_log_likelihood": -3.8777058858012383
+              }
+            ]
+          }
+        },
+        "predictive": {
+          "kernel_mixture": {
+            "mean": 0.03936901191180546,
+            "se": 0.0015328530969308657,
+            "n": 32768,
+            "minimum": -1.8261457945708184,
+            "maximum": 1.524764148467133,
+            "quantiles": {
+              "0.001": -1.2672653891045906,
+              "0.01": -0.8138055863293657,
+              "0.5": 0.04607311007562487,
+              "0.99": 0.8242581343356564,
+              "0.999": 1.1828711612604734
+            }
+          },
+          "tuning": {
+            "selected_k": 4096,
+            "k_trials": [
+              {
+                "k": 128,
+                "tuning_log_likelihood": -3.872885587663258
+              },
+              {
+                "k": 512,
+                "tuning_log_likelihood": -3.8716453768799424
+              },
+              {
+                "k": 2048,
+                "tuning_log_likelihood": -3.8707255095970106
+              },
+              {
+                "k": 4096,
+                "tuning_log_likelihood": -3.870622619615283
+              },
+              {
+                "k": 8192,
+                "tuning_log_likelihood": -3.8708846109733552
+              }
+            ],
+            "k_at_grid_end": false,
+            "n_train": 65536,
+            "selected_alpha": 1e-06,
+            "alpha_trials": [
+              {
+                "alpha": 1e-06,
+                "tuning_log_likelihood": -3.870622621578569
+              },
+              {
+                "alpha": 0.0001,
+                "tuning_log_likelihood": -3.870622816392741
+              },
+              {
+                "alpha": 0.001,
+                "tuning_log_likelihood": -3.870624628173199
+              },
+              {
+                "alpha": 0.01,
+                "tuning_log_likelihood": -3.8706467637177884
+              },
+              {
+                "alpha": 0.05,
+                "tuning_log_likelihood": -3.870831507870774
+              }
+            ]
+          }
+        }
+      },
+      "seconds": 76.26229783299641
+    },
+    {
+      "design_index": 3,
+      "design": [
+        0.01,
+        16.44
+      ],
+      "estimates": {
+        "kl_0": {
+          "kernel_mixture": {
+            "mean": 0.13759738008090033,
+            "se": 0.0028325157197253764,
+            "n": 32768,
+            "minimum": -3.3195142370588613,
+            "maximum": 4.9683936950543055,
+            "quantiles": {
+              "0.001": -2.336892944884385,
+              "0.01": -1.4508361895739448,
+              "0.5": 0.17728877268104704,
+              "0.99": 1.5355992402233463,
+              "0.999": 2.930483363028143
+            }
+          },
+          "tuning": {
+            "selected_k": 512,
+            "k_trials": [
+              {
+                "k": 128,
+                "tuning_log_likelihood": -4.216629384455366
+              },
+              {
+                "k": 512,
+                "tuning_log_likelihood": -4.2140370640419285
+              },
+              {
+                "k": 2048,
+                "tuning_log_likelihood": -4.21561746087757
+              }
+            ],
+            "k_at_grid_end": false,
+            "n_train": 65536,
+            "selected_alpha": 1e-06,
+            "alpha_trials": [
+              {
+                "alpha": 1e-06,
+                "tuning_log_likelihood": -4.214037071667931
+              },
+              {
+                "alpha": 0.0001,
+                "tuning_log_likelihood": -4.214037829525244
+              },
+              {
+                "alpha": 0.001,
+                "tuning_log_likelihood": -4.214044979988271
+              },
+              {
+                "alpha": 0.01,
+                "tuning_log_likelihood": -4.214141443463273
+              },
+              {
+                "alpha": 0.05,
+                "tuning_log_likelihood": -4.215046773383188
+              }
+            ]
+          }
+        },
+        "kl_20": {
+          "kernel_mixture": {
+            "mean": 0.1781657779401688,
+            "se": 0.003048284489259532,
+            "n": 32768,
+            "minimum": -3.3856715363487195,
+            "maximum": 4.617936835327986,
+            "quantiles": {
+              "0.001": -2.607929420190376,
+              "0.01": -1.600812070756289,
+              "0.5": 0.2249591062998808,
+              "0.99": 1.563974512452376,
+              "0.999": 2.5424895206138984
+            }
+          },
+          "tuning": {
+            "selected_k": 512,
+            "k_trials": [
+              {
+                "k": 128,
+                "tuning_log_likelihood": -4.184283472567351
+              },
+              {
+                "k": 512,
+                "tuning_log_likelihood": -4.177200233839719
+              },
+              {
+                "k": 2048,
+                "tuning_log_likelihood": -4.177274104082111
+              }
+            ],
+            "k_at_grid_end": false,
+            "n_train": 65536,
+            "selected_alpha": 1e-06,
+            "alpha_trials": [
+              {
+                "alpha": 1e-06,
+                "tuning_log_likelihood": -4.177200240939968
+              },
+              {
+                "alpha": 0.0001,
+                "tuning_log_likelihood": -4.177200948152483
+              },
+              {
+                "alpha": 0.001,
+                "tuning_log_likelihood": -4.177207765009447
+              },
+              {
+                "alpha": 0.01,
+                "tuning_log_likelihood": -4.177312727563402
+              },
+              {
+                "alpha": 0.05,
+                "tuning_log_likelihood": -4.178460051375655
+              }
+            ]
+          }
+        },
+        "kl_50": {
+          "kernel_mixture": {
+            "mean": 0.23456960131286542,
+            "se": 0.0032366817279749845,
+            "n": 32768,
+            "minimum": -4.662241645720682,
+            "maximum": 2.7402635057942284,
+            "quantiles": {
+              "0.001": -2.7361737583369736,
+              "0.01": -1.6264169025402497,
+              "0.5": 0.286774116554813,
+              "0.99": 1.5539425786497658,
+              "0.999": 2.1996942528873356
+            }
+          },
+          "tuning": {
+            "selected_k": 4096,
+            "k_trials": [
+              {
+                "k": 128,
+                "tuning_log_likelihood": -4.159791420383987
+              },
+              {
+                "k": 512,
+                "tuning_log_likelihood": -4.136514871368195
+              },
+              {
+                "k": 2048,
+                "tuning_log_likelihood": -4.1322676506855665
+              },
+              {
+                "k": 4096,
+                "tuning_log_likelihood": -4.131963725099212
+              },
+              {
+                "k": 8192,
+                "tuning_log_likelihood": -4.132491342881992
+              }
+            ],
+            "k_at_grid_end": false,
+            "n_train": 65536,
+            "selected_alpha": 1e-06,
+            "alpha_trials": [
+              {
+                "alpha": 1e-06,
+                "tuning_log_likelihood": -4.1319637327747785
+              },
+              {
+                "alpha": 0.0001,
+                "tuning_log_likelihood": -4.1319645027591125
+              },
+              {
+                "alpha": 0.001,
+                "tuning_log_likelihood": -4.131972404320235
+              },
+              {
+                "alpha": 0.01,
+                "tuning_log_likelihood": -4.132128630131124
+              },
+              {
+                "alpha": 0.05,
+                "tuning_log_likelihood": -4.1339287233454876
+              }
+            ]
+          }
+        },
+        "predictive": {
+          "kernel_mixture": {
+            "mean": 0.3027545934410432,
+            "se": 0.00376885481688054,
+            "n": 32768,
+            "minimum": -6.041825307066413,
+            "maximum": 3.9127858811213,
+            "quantiles": {
+              "0.001": -2.9582819464614607,
+              "0.01": -1.7172488038969729,
+              "0.5": 0.3198126485936328,
+              "0.99": 2.3541901121582844,
+              "0.999": 3.5654804786278023
+            }
+          },
+          "tuning": {
+            "selected_k": 2048,
+            "k_trials": [
+              {
+                "k": 128,
+                "tuning_log_likelihood": -4.0609702726476264
+              },
+              {
+                "k": 512,
+                "tuning_log_likelihood": -4.058923614051039
+              },
+              {
+                "k": 2048,
+                "tuning_log_likelihood": -4.058766212792745
+              },
+              {
+                "k": 4096,
+                "tuning_log_likelihood": -4.060432846634019
+              },
+              {
+                "k": 8192,
+                "tuning_log_likelihood": -4.065190587418835
+              }
+            ],
+            "k_at_grid_end": false,
+            "n_train": 65536,
+            "selected_alpha": 1e-06,
+            "alpha_trials": [
+              {
+                "alpha": 1e-06,
+                "tuning_log_likelihood": -4.0587662710082935
+              },
+              {
+                "alpha": 0.0001,
+                "tuning_log_likelihood": -4.058772040745475
+              },
+              {
+                "alpha": 0.001,
+                "tuning_log_likelihood": -4.058825068487106
+              },
+              {
+                "alpha": 0.01,
+                "tuning_log_likelihood": -4.0594078575495
+              },
+              {
+                "alpha": 0.05,
+                "tuning_log_likelihood": -4.062879348331698
+              }
+            ]
+          }
+        }
+      },
+      "seconds": 39.741645542002516
+    },
+    {
+      "design_index": 4,
+      "design": [
+        0.01,
+        65.74
+      ],
+      "estimates": {
+        "kl_0": {
+          "kernel_mixture": {
+            "mean": 0.21316083775680295,
+            "se": 0.0034236088578214648,
+            "n": 32768,
+            "minimum": -7.835110134965355,
+            "maximum": 5.120334694121185,
+            "quantiles": {
+              "0.001": -2.8550660484533052,
+              "0.01": -1.740087765253646,
+              "0.5": 0.27084684395017833,
+              "0.99": 1.9213284863050908,
+              "0.999": 3.4955005519170164
+            }
+          },
+          "tuning": {
+            "selected_k": 512,
+            "k_trials": [
+              {
+                "k": 128,
+                "tuning_log_likelihood": -4.659808347949614
+              },
+              {
+                "k": 512,
+                "tuning_log_likelihood": -4.649318181981984
+              },
+              {
+                "k": 2048,
+                "tuning_log_likelihood": -4.650315808191688
+              }
+            ],
+            "k_at_grid_end": false,
+            "n_train": 65536,
+            "selected_alpha": 1e-06,
+            "alpha_trials": [
+              {
+                "alpha": 1e-06,
+                "tuning_log_likelihood": -4.649318182312863
+              },
+              {
+                "alpha": 0.0001,
+                "tuning_log_likelihood": -4.649318223127869
+              },
+              {
+                "alpha": 0.001,
+                "tuning_log_likelihood": -4.649319318100993
+              },
+              {
+                "alpha": 0.01,
+                "tuning_log_likelihood": -4.64939549360033
+              },
+              {
+                "alpha": 0.05,
+                "tuning_log_likelihood": -4.650780513359319
+              }
+            ]
+          }
+        },
+        "kl_20": {
+          "kernel_mixture": {
+            "mean": 0.2666148130404145,
+            "se": 0.0035088434824008976,
+            "n": 32768,
+            "minimum": -4.260445338385571,
+            "maximum": 3.7116663855473577,
+            "quantiles": {
+              "0.001": -3.0291707221844857,
+              "0.01": -1.801385936212202,
+              "0.5": 0.3425007914156635,
+              "0.99": 1.9126361476401899,
+              "0.999": 2.902676877266929
+            }
+          },
+          "tuning": {
+            "selected_k": 2048,
+            "k_trials": [
+              {
+                "k": 128,
+                "tuning_log_likelihood": -4.6194506834692906
+              },
+              {
+                "k": 512,
+                "tuning_log_likelihood": -4.603024228222944
+              },
+              {
+                "k": 2048,
+                "tuning_log_likelihood": -4.602258306785769
+              },
+              {
+                "k": 4096,
+                "tuning_log_likelihood": -4.603508880835381
+              },
+              {
+                "k": 8192,
+                "tuning_log_likelihood": -4.606106720151683
+              }
+            ],
+            "k_at_grid_end": false,
+            "n_train": 65536,
+            "selected_alpha": 0.001,
+            "alpha_trials": [
+              {
+                "alpha": 1e-06,
+                "tuning_log_likelihood": -4.602258304744245
+              },
+              {
+                "alpha": 0.0001,
+                "tuning_log_likelihood": -4.602258119253749
+              },
+              {
+                "alpha": 0.001,
+                "tuning_log_likelihood": -4.602257907473063
+              },
+              {
+                "alpha": 0.01,
+                "tuning_log_likelihood": -4.602376505195549
+              },
+              {
+                "alpha": 0.05,
+                "tuning_log_likelihood": -4.604462415128933
+              }
+            ]
+          }
+        },
+        "kl_50": {
+          "kernel_mixture": {
+            "mean": 0.3340616639260874,
+            "se": 0.0037384820335151377,
+            "n": 32768,
+            "minimum": -6.71300157891266,
+            "maximum": 3.5795256819729637,
+            "quantiles": {
+              "0.001": -3.2450866765247564,
+              "0.01": -1.8311806758717755,
+              "0.5": 0.4107387718572655,
+              "0.99": 1.93532497345131,
+              "0.999": 2.8704232274714956
+            }
+          },
+          "tuning": {
+            "selected_k": 2048,
+            "k_trials": [
+              {
+                "k": 128,
+                "tuning_log_likelihood": -4.618712110420836
+              },
+              {
+                "k": 512,
+                "tuning_log_likelihood": -4.55549240727434
+              },
+              {
+                "k": 2048,
+                "tuning_log_likelihood": -4.544417593965516
+              },
+              {
+                "k": 4096,
+                "tuning_log_likelihood": -4.544426889105009
+              },
+              {
+                "k": 8192,
+                "tuning_log_likelihood": -4.546151682118152
+              }
+            ],
+            "k_at_grid_end": false,
+            "n_train": 65536,
+            "selected_alpha": 0.001,
+            "alpha_trials": [
+              {
+                "alpha": 1e-06,
+                "tuning_log_likelihood": -4.54441756898769
+              },
+              {
+                "alpha": 0.0001,
+                "tuning_log_likelihood": -4.54441518300739
+              },
+              {
+                "alpha": 0.001,
+                "tuning_log_likelihood": -4.544400422775039
+              },
+              {
+                "alpha": 0.01,
+                "tuning_log_likelihood": -4.544586339128994
+              },
+              {
+                "alpha": 0.05,
+                "tuning_log_likelihood": -4.547674347308067
+              }
+            ]
+          }
+        },
+        "predictive": {
+          "kernel_mixture": {
+            "mean": 0.41923577631794956,
+            "se": 0.004200495134227095,
+            "n": 32768,
+            "minimum": -6.458368925211781,
+            "maximum": 3.9345604714172104,
+            "quantiles": {
+              "0.001": -3.3071726320953636,
+              "0.01": -1.8111672100994431,
+              "0.5": 0.45162461604788406,
+              "0.99": 2.643888639059133,
+              "0.999": 3.7059774333638336
+            }
+          },
+          "tuning": {
+            "selected_k": 2048,
+            "k_trials": [
+              {
+                "k": 128,
+                "tuning_log_likelihood": -4.462506973624076
+              },
+              {
+                "k": 512,
+                "tuning_log_likelihood": -4.456398081978748
+              },
+              {
+                "k": 2048,
+                "tuning_log_likelihood": -4.456057405487087
+              },
+              {
+                "k": 4096,
+                "tuning_log_likelihood": -4.4588150802013065
+              },
+              {
+                "k": 8192,
+                "tuning_log_likelihood": -4.466086495235718
+              }
+            ],
+            "k_at_grid_end": false,
+            "n_train": 65536,
+            "selected_alpha": 1e-06,
+            "alpha_trials": [
+              {
+                "alpha": 1e-06,
+                "tuning_log_likelihood": -4.456057488210183
+              },
+              {
+                "alpha": 0.0001,
+                "tuning_log_likelihood": -4.456065688916575
+              },
+              {
+                "alpha": 0.001,
+                "tuning_log_likelihood": -4.456141238643902
+              },
+              {
+                "alpha": 0.01,
+                "tuning_log_likelihood": -4.456985763592021
+              },
+              {
+                "alpha": 0.05,
+                "tuning_log_likelihood": -4.462127673233548
+              }
+            ]
+          }
+        }
+      },
+      "seconds": 41.06888445799996
+    },
+    {
+      "design_index": 5,
+      "design": [
+        0.01,
+        262.96
+      ],
+      "estimates": {
+        "kl_0": {
+          "kernel_mixture": {
+            "mean": 0.03982957531051601,
+            "se": 0.001606799535667403,
+            "n": 32768,
+            "minimum": -2.2900220501521567,
+            "maximum": 2.9274754580285745,
+            "quantiles": {
+              "0.001": -1.2177867623307326,
+              "0.01": -0.7854597112130526,
+              "0.5": 0.05226298940153273,
+              "0.99": 0.9768862014131399,
+              "0.999": 1.7899695773632056
+            }
+          },
+          "tuning": {
+            "selected_k": 128,
+            "k_trials": [
+              {
+                "k": 128,
+                "tuning_log_likelihood": -3.821031499326838
+              },
+              {
+                "k": 512,
+                "tuning_log_likelihood": -3.821381119533662
+              },
+              {
+                "k": 2048,
+                "tuning_log_likelihood": -3.822164076767047
+              }
+            ],
+            "k_at_grid_end": false,
+            "n_train": 65536,
+            "selected_alpha": 1e-06,
+            "alpha_trials": [
+              {
+                "alpha": 1e-06,
+                "tuning_log_likelihood": -3.8210315021721
+              },
+              {
+                "alpha": 0.0001,
+                "tuning_log_likelihood": -3.8210317843589703
+              },
+              {
+                "alpha": 0.001,
+                "tuning_log_likelihood": -3.8210343956083292
+              },
+              {
+                "alpha": 0.01,
+                "tuning_log_likelihood": -3.821065020758904
+              },
+              {
+                "alpha": 0.05,
+                "tuning_log_likelihood": -3.821296824553732
+              }
+            ]
+          }
+        },
+        "kl_20": {
+          "kernel_mixture": {
+            "mean": 0.05723942145866023,
+            "se": 0.0018268633178595377,
+            "n": 32768,
+            "minimum": -2.4231080317937117,
+            "maximum": 2.8915627360955645,
+            "quantiles": {
+              "0.001": -1.2739784776600411,
+              "0.01": -0.9494663866871661,
+              "0.5": 0.065123439906416,
+              "0.99": 1.0456918039389838,
+              "0.999": 1.8271035199227963
+            }
+          },
+          "tuning": {
+            "selected_k": 2048,
+            "k_trials": [
+              {
+                "k": 128,
+                "tuning_log_likelihood": -3.808481286126746
+              },
+              {
+                "k": 512,
+                "tuning_log_likelihood": -3.807421572116305
+              },
+              {
+                "k": 2048,
+                "tuning_log_likelihood": -3.807388615277005
+              },
+              {
+                "k": 4096,
+                "tuning_log_likelihood": -3.8074145329364266
+              },
+              {
+                "k": 8192,
+                "tuning_log_likelihood": -3.807625871638563
+              }
+            ],
+            "k_at_grid_end": false,
+            "n_train": 65536,
+            "selected_alpha": 1e-06,
+            "alpha_trials": [
+              {
+                "alpha": 1e-06,
+                "tuning_log_likelihood": -3.8073886171813127
+              },
+              {
+                "alpha": 0.0001,
+                "tuning_log_likelihood": -3.8073888064437584
+              },
+              {
+                "alpha": 0.001,
+                "tuning_log_likelihood": -3.8073905937898314
+              },
+              {
+                "alpha": 0.01,
+                "tuning_log_likelihood": -3.8074150283119486
+              },
+              {
+                "alpha": 0.05,
+                "tuning_log_likelihood": -3.807662336143104
+              }
+            ]
+          }
+        },
+        "kl_50": {
+          "kernel_mixture": {
+            "mean": 0.0733253260093392,
+            "se": 0.0019891962438134646,
+            "n": 32768,
+            "minimum": -2.9071432367030194,
+            "maximum": 2.5077916149969184,
+            "quantiles": {
+              "0.001": -1.6581773151910455,
+              "0.01": -1.0208708512546742,
+              "0.5": 0.07825057504322697,
+              "0.99": 1.0777134457183093,
+              "0.999": 1.7944618217696502
+            }
+          },
+          "tuning": {
+            "selected_k": 4096,
+            "k_trials": [
+              {
+                "k": 128,
+                "tuning_log_likelihood": -3.7952562873322067
+              },
+              {
+                "k": 512,
+                "tuning_log_likelihood": -3.7940989056037
+              },
+              {
+                "k": 2048,
+                "tuning_log_likelihood": -3.7935358965488275
+              },
+              {
+                "k": 4096,
+                "tuning_log_likelihood": -3.793448092883952
+              },
+              {
+                "k": 8192,
+                "tuning_log_likelihood": -3.7937364464696346
+              }
+            ],
+            "k_at_grid_end": false,
+            "n_train": 65536,
+            "selected_alpha": 0.01,
+            "alpha_trials": [
+              {
+                "alpha": 1e-06,
+                "tuning_log_likelihood": -3.793448090960859
+              },
+              {
+                "alpha": 0.0001,
+                "tuning_log_likelihood": -3.7934479018285874
+              },
+              {
+                "alpha": 0.001,
+                "tuning_log_likelihood": -3.7934462960456297
+              },
+              {
+                "alpha": 0.01,
+                "tuning_log_likelihood": -3.793441239022054
+              },
+              {
+                "alpha": 0.05,
+                "tuning_log_likelihood": -3.793638901654047
+              }
+            ]
+          }
+        },
+        "predictive": {
+          "kernel_mixture": {
+            "mean": 0.08428059238565544,
+            "se": 0.002179043930403434,
+            "n": 32768,
+            "minimum": -3.0432634021371765,
+            "maximum": 2.9459683304517954,
+            "quantiles": {
+              "0.001": -2.0012309632048173,
+              "0.01": -1.115862835047396,
+              "0.5": 0.08912959891673844,
+              "0.99": 1.2128476633009255,
+              "0.999": 1.9146555051092835
+            }
+          },
+          "tuning": {
+            "selected_k": 2048,
+            "k_trials": [
+              {
+                "k": 128,
+                "tuning_log_likelihood": -3.7819332348966084
+              },
+              {
+                "k": 512,
+                "tuning_log_likelihood": -3.781331120857329
+              },
+              {
+                "k": 2048,
+                "tuning_log_likelihood": -3.7809029921250534
+              },
+              {
+                "k": 4096,
+                "tuning_log_likelihood": -3.781002457923762
+              },
+              {
+                "k": 8192,
+                "tuning_log_likelihood": -3.7817344555978645
+              }
+            ],
+            "k_at_grid_end": false,
+            "n_train": 65536,
+            "selected_alpha": 1e-06,
+            "alpha_trials": [
+              {
+                "alpha": 1e-06,
+                "tuning_log_likelihood": -3.780902994003112
+              },
+              {
+                "alpha": 0.0001,
+                "tuning_log_likelihood": -3.780903181460454
+              },
+              {
+                "alpha": 0.001,
+                "tuning_log_likelihood": -3.780905023999864
+              },
+              {
+                "alpha": 0.01,
+                "tuning_log_likelihood": -3.7809366865425975
+              },
+              {
+                "alpha": 0.05,
+                "tuning_log_likelihood": -3.7813324748255983
+              }
+            ]
+          }
+        }
+      },
+      "seconds": 43.881968249996135
+    },
+    {
+      "design_index": 6,
+      "design": [
+        0.05,
+        89.41
+      ],
+      "estimates": {
+        "kl_0": {
+          "kernel_mixture": {
+            "mean": 0.18234920257085718,
+            "se": 0.003149176092386681,
+            "n": 32768,
+            "minimum": -3.905783327340333,
+            "maximum": 5.0803259736436255,
+            "quantiles": {
+              "0.001": -2.6665744015774466,
+              "0.01": -1.6390909800763809,
+              "0.5": 0.22274324804346368,
+              "0.99": 1.7533615823676547,
+              "0.999": 3.247222608393439
+            }
+          },
+          "tuning": {
+            "selected_k": 512,
+            "k_trials": [
+              {
+                "k": 128,
+                "tuning_log_likelihood": -4.162146171300261
+              },
+              {
+                "k": 512,
+                "tuning_log_likelihood": -4.159626116007436
+              },
+              {
+                "k": 2048,
+                "tuning_log_likelihood": -4.161366527158457
+              }
+            ],
+            "k_at_grid_end": false,
+            "n_train": 65536,
+            "selected_alpha": 1e-06,
+            "alpha_trials": [
+              {
+                "alpha": 1e-06,
+                "tuning_log_likelihood": -4.159626129568253
+              },
+              {
+                "alpha": 0.0001,
+                "tuning_log_likelihood": -4.159627476335728
+              },
+              {
+                "alpha": 0.001,
+                "tuning_log_likelihood": -4.159640103467643
+              },
+              {
+                "alpha": 0.01,
+                "tuning_log_likelihood": -4.159802705432575
+              },
+              {
+                "alpha": 0.05,
+                "tuning_log_likelihood": -4.161193371259442
+              }
+            ]
+          }
+        },
+        "kl_20": {
+          "kernel_mixture": {
+            "mean": 0.2293586121667932,
+            "se": 0.0033450105613658035,
+            "n": 32768,
+            "minimum": -4.099200090852914,
+            "maximum": 4.75571275288586,
+            "quantiles": {
+              "0.001": -2.852328354138123,
+              "0.01": -1.7476093878130228,
+              "0.5": 0.2846810802505826,
+              "0.99": 1.7627305582587425,
+              "0.999": 2.9578078195812294
+            }
+          },
+          "tuning": {
+            "selected_k": 512,
+            "k_trials": [
+              {
+                "k": 128,
+                "tuning_log_likelihood": -4.121743127401247
+              },
+              {
+                "k": 512,
+                "tuning_log_likelihood": -4.116003562852416
+              },
+              {
+                "k": 2048,
+                "tuning_log_likelihood": -4.116386942876904
+              }
+            ],
+            "k_at_grid_end": false,
+            "n_train": 65536,
+            "selected_alpha": 1e-06,
+            "alpha_trials": [
+              {
+                "alpha": 1e-06,
+                "tuning_log_likelihood": -4.116003575635941
+              },
+              {
+                "alpha": 0.0001,
+                "tuning_log_likelihood": -4.116004848366021
+              },
+              {
+                "alpha": 0.001,
+                "tuning_log_likelihood": -4.116017063281603
+              },
+              {
+                "alpha": 0.01,
+                "tuning_log_likelihood": -4.116198233108742
+              },
+              {
+                "alpha": 0.05,
+                "tuning_log_likelihood": -4.1179897175007145
+              }
+            ]
+          }
+        },
+        "kl_50": {
+          "kernel_mixture": {
+            "mean": 0.2941180123668409,
+            "se": 0.0035060628274918995,
+            "n": 32768,
+            "minimum": -5.469117235829918,
+            "maximum": 2.989878425981093,
+            "quantiles": {
+              "0.001": -2.906163633878154,
+              "0.01": -1.769070213330594,
+              "0.5": 0.35419518497773606,
+              "0.99": 1.7601674047187479,
+              "0.999": 2.429550353838394
+            }
+          },
+          "tuning": {
+            "selected_k": 4096,
+            "k_trials": [
+              {
+                "k": 128,
+                "tuning_log_likelihood": -4.09636640687729
+              },
+              {
+                "k": 512,
+                "tuning_log_likelihood": -4.068537877128186
+              },
+              {
+                "k": 2048,
+                "tuning_log_likelihood": -4.063734980948822
+              },
+              {
+                "k": 4096,
+                "tuning_log_likelihood": -4.063491431205588
+              },
+              {
+                "k": 8192,
+                "tuning_log_likelihood": -4.0646436908138295
+              }
+            ],
+            "k_at_grid_end": false,
+            "n_train": 65536,
+            "selected_alpha": 1e-06,
+            "alpha_trials": [
+              {
+                "alpha": 1e-06,
+                "tuning_log_likelihood": -4.063491434704729
+              },
+              {
+                "alpha": 0.0001,
+                "tuning_log_likelihood": -4.063491805028836
+              },
+              {
+                "alpha": 0.001,
+                "tuning_log_likelihood": -4.0634972587886296
+              },
+              {
+                "alpha": 0.01,
+                "tuning_log_likelihood": -4.063705620036963
+              },
+              {
+                "alpha": 0.05,
+                "tuning_log_likelihood": -4.066304176995811
+              }
+            ]
+          }
+        },
+        "predictive": {
+          "kernel_mixture": {
+            "mean": 0.3754263424313753,
+            "se": 0.004120566084737558,
+            "n": 32768,
+            "minimum": -6.409373125719588,
+            "maximum": 5.1920937945071355,
+            "quantiles": {
+              "0.001": -3.2695481238215653,
+              "0.01": -1.8386351219844976,
+              "0.5": 0.3915932532616493,
+              "0.99": 2.6036522022861095,
+              "0.999": 4.20539804775736
+            }
+          },
+          "tuning": {
+            "selected_k": 512,
+            "k_trials": [
+              {
+                "k": 128,
+                "tuning_log_likelihood": -3.9791157184504105
+              },
+              {
+                "k": 512,
+                "tuning_log_likelihood": -3.977851192779829
+              },
+              {
+                "k": 2048,
+                "tuning_log_likelihood": -3.9781304967106466
+              }
+            ],
+            "k_at_grid_end": false,
+            "n_train": 65536,
+            "selected_alpha": 1e-06,
+            "alpha_trials": [
+              {
+                "alpha": 1e-06,
+                "tuning_log_likelihood": -3.977851221081347
+              },
+              {
+                "alpha": 0.0001,
+                "tuning_log_likelihood": -3.977854096927479
+              },
+              {
+                "alpha": 0.001,
+                "tuning_log_likelihood": -3.9778861312397606
+              },
+              {
+                "alpha": 0.01,
+                "tuning_log_likelihood": -3.978480097286214
+              },
+              {
+                "alpha": 0.05,
+                "tuning_log_likelihood": -3.982857651722041
+              }
+            ]
+          }
+        }
+      },
+      "seconds": 33.517263875000936
+    },
+    {
+      "design_index": 7,
+      "design": [
+        0.05,
+        357.64
+      ],
+      "estimates": {
+        "kl_0": {
+          "kernel_mixture": {
+            "mean": 0.3005904427743979,
+            "se": 0.003859581503313676,
+            "n": 32768,
+            "minimum": -8.183426926615379,
+            "maximum": 5.223424955638252,
+            "quantiles": {
+              "0.001": -3.3348661084101447,
+              "0.01": -1.9265833301736566,
+              "0.5": 0.363541080197475,
+              "0.99": 2.252281053329224,
+              "0.999": 3.9356185368612286
+            }
+          },
+          "tuning": {
+            "selected_k": 512,
+            "k_trials": [
+              {
+                "k": 128,
+                "tuning_log_likelihood": -4.557845936666648
+              },
+              {
+                "k": 512,
+                "tuning_log_likelihood": -4.548930598311117
+              },
+              {
+                "k": 2048,
+                "tuning_log_likelihood": -4.550261196233592
+              }
+            ],
+            "k_at_grid_end": false,
+            "n_train": 65536,
+            "selected_alpha": 1e-06,
+            "alpha_trials": [
+              {
+                "alpha": 1e-06,
+                "tuning_log_likelihood": -4.548930630341837
+              },
+              {
+                "alpha": 0.0001,
+                "tuning_log_likelihood": -4.5489338109217865
+              },
+              {
+                "alpha": 0.001,
+                "tuning_log_likelihood": -4.548963583091797
+              },
+              {
+                "alpha": 0.01,
+                "tuning_log_likelihood": -4.549339136890882
+              },
+              {
+                "alpha": 0.05,
+                "tuning_log_likelihood": -4.55226975892705
+              }
+            ]
+          }
+        },
+        "kl_20": {
+          "kernel_mixture": {
+            "mean": 0.36276392664107326,
+            "se": 0.003908775602653196,
+            "n": 32768,
+            "minimum": -6.636408138407013,
+            "maximum": 3.918201270313604,
+            "quantiles": {
+              "0.001": -3.259214601867233,
+              "0.01": -1.976824375543786,
+              "0.5": 0.44828857134879607,
+              "0.99": 2.2323887722365567,
+              "0.999": 3.27551007883924
+            }
+          },
+          "tuning": {
+            "selected_k": 2048,
+            "k_trials": [
+              {
+                "k": 128,
+                "tuning_log_likelihood": -4.507285337290818
+              },
+              {
+                "k": 512,
+                "tuning_log_likelihood": -4.4941421292809824
+              },
+              {
+                "k": 2048,
+                "tuning_log_likelihood": -4.4938638137183275
+              },
+              {
+                "k": 4096,
+                "tuning_log_likelihood": -4.496040538616274
+              },
+              {
+                "k": 8192,
+                "tuning_log_likelihood": -4.500313584460974
+              }
+            ],
+            "k_at_grid_end": false,
+            "n_train": 65536,
+            "selected_alpha": 1e-06,
+            "alpha_trials": [
+              {
+                "alpha": 1e-06,
+                "tuning_log_likelihood": -4.4938638257405055
+              },
+              {
+                "alpha": 0.0001,
+                "tuning_log_likelihood": -4.4938650441132495
+              },
+              {
+                "alpha": 0.001,
+                "tuning_log_likelihood": -4.493878591836537
+              },
+              {
+                "alpha": 0.01,
+                "tuning_log_likelihood": -4.494202682331347
+              },
+              {
+                "alpha": 0.05,
+                "tuning_log_likelihood": -4.497809959515789
+              }
+            ]
+          }
+        },
+        "kl_50": {
+          "kernel_mixture": {
+            "mean": 0.4424136642574331,
+            "se": 0.004102997553892218,
+            "n": 32768,
+            "minimum": -7.784198234632545,
+            "maximum": 3.94355104918601,
+            "quantiles": {
+              "0.001": -3.463505113824007,
+              "0.01": -2.01237101313888,
+              "0.5": 0.5329971469439945,
+              "0.99": 2.2499379910784016,
+              "0.999": 3.2714099246074007
+            }
+          },
+          "tuning": {
+            "selected_k": 2048,
+            "k_trials": [
+              {
+                "k": 128,
+                "tuning_log_likelihood": -4.514986056274203
+              },
+              {
+                "k": 512,
+                "tuning_log_likelihood": -4.4333223939609745
+              },
+              {
+                "k": 2048,
+                "tuning_log_likelihood": -4.42506906607258
+              },
+              {
+                "k": 4096,
+                "tuning_log_likelihood": -4.4257091978712175
+              },
+              {
+                "k": 8192,
+                "tuning_log_likelihood": -4.429179973983899
+              }
+            ],
+            "k_at_grid_end": false,
+            "n_train": 65536,
+            "selected_alpha": 1e-06,
+            "alpha_trials": [
+              {
+                "alpha": 1e-06,
+                "tuning_log_likelihood": -4.425069076426389
+              },
+              {
+                "alpha": 0.0001,
+                "tuning_log_likelihood": -4.425070195541068
+              },
+              {
+                "alpha": 0.001,
+                "tuning_log_likelihood": -4.425087919671863
+              },
+              {
+                "alpha": 0.01,
+                "tuning_log_likelihood": -4.425640841318767
+              },
+              {
+                "alpha": 0.05,
+                "tuning_log_likelihood": -4.430756704012806
+              }
+            ]
+          }
+        },
+        "predictive": {
+          "kernel_mixture": {
+            "mean": 0.5448215961168059,
+            "se": 0.004635085042973623,
+            "n": 32768,
+            "minimum": -6.4503059827405185,
+            "maximum": 5.279891691941798,
+            "quantiles": {
+              "0.001": -3.565425757602328,
+              "0.01": -1.981530704791025,
+              "0.5": 0.5778349003875116,
+              "0.99": 2.9975893763488504,
+              "0.999": 4.526593755467231
+            }
+          },
+          "tuning": {
+            "selected_k": 512,
+            "k_trials": [
+              {
+                "k": 128,
+                "tuning_log_likelihood": -4.323933379856584
+              },
+              {
+                "k": 512,
+                "tuning_log_likelihood": -4.320101293352452
+              },
+              {
+                "k": 2048,
+                "tuning_log_likelihood": -4.320472082262243
+              }
+            ],
+            "k_at_grid_end": false,
+            "n_train": 65536,
+            "selected_alpha": 0.001,
+            "alpha_trials": [
+              {
+                "alpha": 1e-06,
+                "tuning_log_likelihood": -4.320100521536514
+              },
+              {
+                "alpha": 0.0001,
+                "tuning_log_likelihood": -4.320037656271058
+              },
+              {
+                "alpha": 0.001,
+                "tuning_log_likelihood": -4.319861091672977
+              },
+              {
+                "alpha": 0.01,
+                "tuning_log_likelihood": -4.320700806576035
+              },
+              {
+                "alpha": 0.05,
+                "tuning_log_likelihood": -4.327835942161942
+              }
+            ]
+          }
+        }
+      },
+      "seconds": 34.25522966599965
+    },
+    {
+      "design_index": 8,
+      "design": [
+        0.05,
+        1430.54
+      ],
+      "estimates": {
+        "kl_0": {
+          "kernel_mixture": {
+            "mean": 0.050087037378019714,
+            "se": 0.001778826562534868,
+            "n": 32768,
+            "minimum": -2.480457958278226,
+            "maximum": 3.292946072056477,
+            "quantiles": {
+              "0.001": -1.3248851635050365,
+              "0.01": -0.8562847647948703,
+              "0.5": 0.0633168757685838,
+              "0.99": 1.0981771088281798,
+              "0.999": 2.016128629873095
+            }
+          },
+          "tuning": {
+            "selected_k": 128,
+            "k_trials": [
+              {
+                "k": 128,
+                "tuning_log_likelihood": -3.806113759282707
+              },
+              {
+                "k": 512,
+                "tuning_log_likelihood": -3.806704961717741
+              },
+              {
+                "k": 2048,
+                "tuning_log_likelihood": -3.8076370739913283
+              }
+            ],
+            "k_at_grid_end": false,
+            "n_train": 65536,
+            "selected_alpha": 1e-06,
+            "alpha_trials": [
+              {
+                "alpha": 1e-06,
+                "tuning_log_likelihood": -3.8061137633338653
+              },
+              {
+                "alpha": 0.0001,
+                "tuning_log_likelihood": -3.8061141650490713
+              },
+              {
+                "alpha": 0.001,
+                "tuning_log_likelihood": -3.8061178760238317
+              },
+              {
+                "alpha": 0.01,
+                "tuning_log_likelihood": -3.8061607721668
+              },
+              {
+                "alpha": 0.05,
+                "tuning_log_likelihood": -3.8064729012326577
+              }
+            ]
+          }
+        },
+        "kl_20": {
+          "kernel_mixture": {
+            "mean": 0.07012917376418074,
+            "se": 0.0020287190787703284,
+            "n": 32768,
+            "minimum": -2.778533896370446,
+            "maximum": 3.801422554034974,
+            "quantiles": {
+              "0.001": -1.5600161367163985,
+              "0.01": -1.0452569336783064,
+              "0.5": 0.07798197165385545,
+              "0.99": 1.1779724617684892,
+              "0.999": 2.176438146416248
+            }
+          },
+          "tuning": {
+            "selected_k": 512,
+            "k_trials": [
+              {
+                "k": 128,
+                "tuning_log_likelihood": -3.7909972167532695
+              },
+              {
+                "k": 512,
+                "tuning_log_likelihood": -3.7901625873618197
+              },
+              {
+                "k": 2048,
+                "tuning_log_likelihood": -3.7903244115230326
+              }
+            ],
+            "k_at_grid_end": false,
+            "n_train": 65536,
+            "selected_alpha": 1e-06,
+            "alpha_trials": [
+              {
+                "alpha": 1e-06,
+                "tuning_log_likelihood": -3.7901625904071117
+              },
+              {
+                "alpha": 0.0001,
+                "tuning_log_likelihood": -3.7901628928212983
+              },
+              {
+                "alpha": 0.001,
+                "tuning_log_likelihood": -3.7901657264367143
+              },
+              {
+                "alpha": 0.01,
+                "tuning_log_likelihood": -3.7902023391245274
+              },
+              {
+                "alpha": 0.05,
+                "tuning_log_likelihood": -3.7905385951033614
+              }
+            ]
+          }
+        },
+        "kl_50": {
+          "kernel_mixture": {
+            "mean": 0.08865204284393312,
+            "se": 0.0021656920759761285,
+            "n": 32768,
+            "minimum": -3.41703480455096,
+            "maximum": 2.736817756778457,
+            "quantiles": {
+              "0.001": -1.8049847539072184,
+              "0.01": -1.0986783615099531,
+              "0.5": 0.09341352676661008,
+              "0.99": 1.2059984094064946,
+              "0.999": 1.9873890416991464
+            }
+          },
+          "tuning": {
+            "selected_k": 4096,
+            "k_trials": [
+              {
+                "k": 128,
+                "tuning_log_likelihood": -3.7760927205219765
+              },
+              {
+                "k": 512,
+                "tuning_log_likelihood": -3.7748835315619265
+              },
+              {
+                "k": 2048,
+                "tuning_log_likelihood": -3.7743804865096404
+              },
+              {
+                "k": 4096,
+                "tuning_log_likelihood": -3.7743451595866144
+              },
+              {
+                "k": 8192,
+                "tuning_log_likelihood": -3.774786852118117
+              }
+            ],
+            "k_at_grid_end": false,
+            "n_train": 65536,
+            "selected_alpha": 0.01,
+            "alpha_trials": [
+              {
+                "alpha": 1e-06,
+                "tuning_log_likelihood": -3.774345156999969
+              },
+              {
+                "alpha": 0.0001,
+                "tuning_log_likelihood": -3.7743449026049367
+              },
+              {
+                "alpha": 0.001,
+                "tuning_log_likelihood": -3.7743427422794458
+              },
+              {
+                "alpha": 0.01,
+                "tuning_log_likelihood": -3.7743357959740926
+              },
+              {
+                "alpha": 0.05,
+                "tuning_log_likelihood": -3.774591273757556
+              }
+            ]
+          }
+        },
+        "predictive": {
+          "kernel_mixture": {
+            "mean": 0.10120243743813859,
+            "se": 0.0023609663072553183,
+            "n": 32768,
+            "minimum": -3.7183556835128773,
+            "maximum": 3.2108934183796114,
+            "quantiles": {
+              "0.001": -2.1090321998430035,
+              "0.01": -1.1939755139674746,
+              "0.5": 0.10534664555038598,
+              "0.99": 1.3365469358347348,
+              "0.999": 2.1557702730307
+            }
+          },
+          "tuning": {
+            "selected_k": 2048,
+            "k_trials": [
+              {
+                "k": 128,
+                "tuning_log_likelihood": -3.7608111104339743
+              },
+              {
+                "k": 512,
+                "tuning_log_likelihood": -3.7603643042478296
+              },
+              {
+                "k": 2048,
+                "tuning_log_likelihood": -3.7600442812961723
+              },
+              {
+                "k": 4096,
+                "tuning_log_likelihood": -3.7602212282417504
+              },
+              {
+                "k": 8192,
+                "tuning_log_likelihood": -3.761161512581411
+              }
+            ],
+            "k_at_grid_end": false,
+            "n_train": 65536,
+            "selected_alpha": 1e-06,
+            "alpha_trials": [
+              {
+                "alpha": 1e-06,
+                "tuning_log_likelihood": -3.7600442832073124
+              },
+              {
+                "alpha": 0.0001,
+                "tuning_log_likelihood": -3.760044474545732
+              },
+              {
+                "alpha": 0.001,
+                "tuning_log_likelihood": -3.7600464068193733
+              },
+              {
+                "alpha": 0.01,
+                "tuning_log_likelihood": -3.7600838678661592
+              },
+              {
+                "alpha": 0.05,
+                "tuning_log_likelihood": -3.760583225878815
+              }
+            ]
+          }
+        }
+      },
+      "seconds": 35.713669207994826
+    }
+  ],
+  "seconds": 458.7348931669985
+}

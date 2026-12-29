@@ -1,0 +1,364 @@
+{
+  "entries": [
+    {
+      "name": "nominal cooling times tau_0 for L = 2, 10, 50 mm (s)",
+      "value": [
+        9.36,
+        65.74,
+        357.64
+      ],
+      "paper": "9.36, 65.74, 357.64",
+      "note": null
+    },
+    {
+      "name": "candidate times equal round(f tau_0, 2) for f = 1/4, 1, 4",
+      "value": true,
+      "paper": null,
+      "note": null
+    },
+    {
+      "name": "range of measurement times (s)",
+      "value": [
+        2.34,
+        1430.54
+      ],
+      "paper": "2.3 to 1431",
+      "note": null
+    },
+    {
+      "name": "initial reference mean F(0.05, 400000) (degC)",
+      "value": 869.4775968872025,
+      "paper": "869.48",
+      "note": null
+    },
+    {
+      "name": "parameter-EIG argmax (design index)",
+      "value": 1,
+      "paper": "1 (2 mm, 9.4 s)",
+      "note": null
+    },
+    {
+      "name": "validation-EIG argmax",
+      "value": 7,
+      "paper": "7 (50 mm, 357.6 s)",
+      "note": null
+    },
+    {
+      "name": "predictive-EIG argmax",
+      "value": 7,
+      "paper": "7",
+      "note": null
+    },
+    {
+      "name": "parameter optimum: parameter EIG",
+      "value": 1.276958557518867,
+      "paper": "1.277",
+      "note": null
+    },
+    {
+      "name": "parameter optimum: validation EIG",
+      "value": 0.06922772993359683,
+      "paper": "0.069",
+      "note": null
+    },
+    {
+      "name": "validation optimum: parameter EIG",
+      "value": 1.1580272097294229,
+      "paper": "1.158",
+      "note": null
+    },
+    {
+      "name": "validation optimum: validation EIG",
+      "value": 0.31177723565368876,
+      "paper": "0.312",
+      "note": null
+    },
+    {
+      "name": "validation EIG of (10 mm, 263 s) (index 5)",
+      "value": 0.041739978234377695,
+      "paper": "0.042",
+      "note": null
+    },
+    {
+      "name": "ratio of discrepancy information, validation / parameter optimum",
+      "value": 4.503646673850857,
+      "paper": "more than four times",
+      "note": null
+    },
+    {
+      "name": "low-EIG design of the figure (design index)",
+      "value": 5,
+      "paper": "5 (10 mm, 263 s)",
+      "note": null
+    },
+    {
+      "name": "outcomes with more discrepancy information at the validation optimum",
+      "value": 0.957,
+      "paper": "96%",
+      "note": null
+    },
+    {
+      "name": "kernel mixture at the validation optimum, large budget (mean of 3)",
+      "value": 0.3062587688692535,
+      "paper": "0.306",
+      "note": null
+    },
+    {
+      "name": "BA at the validation optimum, large budget (mean of 3)",
+      "value": 0.3094236443722251,
+      "paper": "0.309",
+      "note": null
+    },
+    {
+      "name": "forward estimators selecting the validation optimum (runs)",
+      "value": "27/27",
+      "paper": "every repetition and budget",
+      "note": null
+    },
+    {
+      "name": "exact gain of the validation over the parameter optimum, shift 0 degC",
+      "value": 0.24254950572009193,
+      "paper": "0.2425 (0.243)",
+      "note": null
+    },
+    {
+      "name": "exact validation-EIG argmax, shift 0 degC",
+      "value": 7,
+      "paper": "7",
+      "note": null
+    },
+    {
+      "name": "exact gain of the validation over the parameter optimum, shift 20 degC",
+      "value": 0.27765267179641206,
+      "paper": "0.2777 (0.278)",
+      "note": null
+    },
+    {
+      "name": "exact validation-EIG argmax, shift 20 degC",
+      "value": 7,
+      "paper": "7",
+      "note": null
+    },
+    {
+      "name": "exact gain of the validation over the parameter optimum, shift 50 degC",
+      "value": 0.32321181282592715,
+      "paper": "0.3232 (0.323)",
+      "note": null
+    },
+    {
+      "name": "exact validation-EIG argmax, shift 50 degC",
+      "value": 7,
+      "paper": "7",
+      "note": null
+    },
+    {
+      "name": "kernel-mixture RMSE, kl_0",
+      "value": 0.00503339037762558,
+      "paper": null,
+      "note": null
+    },
+    {
+      "name": "kernel-mixture selections, kl_0 (exact argmax 7)",
+      "value": [
+        7,
+        7,
+        7
+      ],
+      "paper": null,
+      "note": null
+    },
+    {
+      "name": "estimated gain +- SE across repetitions, kl_0",
+      "value": [
+        0.24138324993202884,
+        0.0017537980438067926
+      ],
+      "paper": "0.2414 +- 0.0018 (0.241)",
+      "note": null
+    },
+    {
+      "name": "kernel-mixture RMSE, kl_20",
+      "value": 0.0043465716706297,
+      "paper": null,
+      "note": null
+    },
+    {
+      "name": "kernel-mixture selections, kl_20 (exact argmax 7)",
+      "value": [
+        7,
+        7,
+        7
+      ],
+      "paper": null,
+      "note": null
+    },
+    {
+      "name": "estimated gain +- SE across repetitions, kl_20",
+      "value": [
+        0.2777719365828332,
+        0.0018604211546365634
+      ],
+      "paper": "0.2778 +- 0.0019 (0.278)",
+      "note": null
+    },
+    {
+      "name": "kernel-mixture RMSE, kl_50",
+      "value": 0.003722563541720675,
+      "paper": null,
+      "note": null
+    },
+    {
+      "name": "kernel-mixture selections, kl_50 (exact argmax 7)",
+      "value": [
+        7,
+        7,
+        7
+      ],
+      "paper": null,
+      "note": null
+    },
+    {
+      "name": "estimated gain +- SE across repetitions, kl_50",
+      "value": [
+        0.3242483919195179,
+        0.001765587155501957
+      ],
+      "paper": "0.3242 +- 0.0018 (0.324)",
+      "note": null
+    },
+    {
+      "name": "kernel-mixture RMSE, predictive",
+      "value": 0.004960245072646653,
+      "paper": null,
+      "note": null
+    },
+    {
+      "name": "kernel-mixture selections, predictive (exact argmax 7)",
+      "value": [
+        7,
+        7,
+        7
+      ],
+      "paper": null,
+      "note": null
+    },
+    {
+      "name": "largest kernel-mixture RMSE over the four targets",
+      "value": 0.00503339037762558,
+      "paper": "at most 0.0050",
+      "note": null
+    },
+    {
+      "name": "response at the prior locations F(0.06187, 402250) (degC)",
+      "value": 817.5068231388731,
+      "paper": "817.51",
+      "note": null
+    },
+    {
+      "name": "reference-mean grid 540:10:1160, probability covered",
+      "value": 0.999795081000385,
+      "paper": "99.98%",
+      "note": null
+    },
+    {
+      "name": "exact prospective EIG argmax",
+      "value": 7,
+      "paper": "7",
+      "note": null
+    },
+    {
+      "name": "exact representative EIG argmax",
+      "value": 7,
+      "paper": "7",
+      "note": null
+    },
+    {
+      "name": "exact prospective EIG at the selected design",
+      "value": 0.36297495892402,
+      "paper": "0.363",
+      "note": null
+    },
+    {
+      "name": "exact representative EIG at the selected design",
+      "value": 0.25453187955973533,
+      "paper": "0.255",
+      "note": null
+    },
+    {
+      "name": "prospective selections (64 scenarios), per repetition",
+      "value": [
+        7,
+        7,
+        7
+      ],
+      "paper": "7, 7, 7",
+      "note": null
+    },
+    {
+      "name": "representative selections, per repetition",
+      "value": [
+        7,
+        7,
+        7
+      ],
+      "paper": "7, 7, 7",
+      "note": null
+    },
+    {
+      "name": "largest |mean of 3 prospective estimates - exact| over the nine designs",
+      "value": 0.002888898438377377,
+      "paper": "within 0.003",
+      "note": null
+    },
+    {
+      "name": "largest |mean of 3 representative estimates - exact| over the nine designs",
+      "value": 0.012394443975772468,
+      "paper": null,
+      "note": null
+    },
+    {
+      "name": "validation optimum, training pairs 4,096 / 16,384 / 65,536 (mean of 3)",
+      "value": [
+        0.35430168123750544,
+        0.3618206816327685,
+        0.36620511239307313
+      ],
+      "paper": "0.354 -> 0.366",
+      "note": null
+    },
+    {
+      "name": "ordering parameter optimum < nominal < validation optimum at every training count",
+      "value": true,
+      "paper": "ordering unchanged",
+      "note": null
+    },
+    {
+      "name": "BA minus kernel mixture, mean over 36 fits",
+      "value": 0.00486015096295438,
+      "paper": "0.0049",
+      "note": null
+    },
+    {
+      "name": "BA minus kernel mixture, range",
+      "value": [
+        0.0018632254900657428,
+        0.010363464902627212
+      ],
+      "paper": null,
+      "note": null
+    },
+    {
+      "name": "largest EIG change, grids refined (shifts 0/20/50, representative)",
+      "value": 2.9832218020331425e-05,
+      "paper": "less than 1e-4",
+      "note": null
+    },
+    {
+      "name": "largest prospective-EIG change, reference-mean step 5 degC",
+      "value": 2.737627109894447e-06,
+      "paper": "less than 1e-4",
+      "note": null
+    }
+  ],
+  "seconds": 0.008601624998846091
+}

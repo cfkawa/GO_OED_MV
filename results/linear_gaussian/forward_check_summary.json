@@ -1,0 +1,224 @@
+{
+  "scope": "3 angles x 3 repetitions; signed and KL discrepancies; exact learning marginal",
+  "repetitions": [
+    0,
+    1,
+    2
+  ],
+  "seeds": [
+    982417,
+    1082420,
+    1182423
+  ],
+  "rows": [
+    {
+      "metric": "signed",
+      "n_train": 16384,
+      "method": "kernel",
+      "mean_gap": 0.0031673118725266854,
+      "between_repetition_se": 0.0004615974680256074,
+      "max_gap": 0.00591096374266685,
+      "rmse": 0.003631957026406335,
+      "max_abs_error": 0.006580586311843106,
+      "selected_k": [
+        128,
+        32,
+        512,
+        256,
+        64,
+        2048,
+        256,
+        64,
+        2048
+      ]
+    },
+    {
+      "metric": "signed",
+      "n_train": 16384,
+      "method": "ba",
+      "mean_gap": 0.0018482852359129331,
+      "between_repetition_se": 0.00017632289720198135,
+      "max_gap": 0.003172839764639306,
+      "rmse": 0.0028972547240952435,
+      "max_abs_error": 0.005525120141798512
+    },
+    {
+      "metric": "signed",
+      "n_train": 65536,
+      "method": "kernel",
+      "mean_gap": 0.0017404363369415965,
+      "between_repetition_se": 0.0001620182159741741,
+      "max_gap": 0.0028128572977806315,
+      "rmse": 0.0025134497310769117,
+      "max_abs_error": 0.00376586254572131,
+      "selected_k": [
+        512,
+        32,
+        2048,
+        512,
+        64,
+        2048,
+        512,
+        256,
+        2048
+      ]
+    },
+    {
+      "metric": "signed",
+      "n_train": 65536,
+      "method": "ba",
+      "mean_gap": 0.0009752695144813207,
+      "between_repetition_se": 5.6711453654349607e-05,
+      "max_gap": 0.0016624651145529825,
+      "rmse": 0.0023134025487210586,
+      "max_abs_error": 0.0036186255476031715
+    },
+    {
+      "metric": "kl",
+      "n_train": 16384,
+      "method": "kernel",
+      "mean_gap": 0.003664903583038183,
+      "between_repetition_se": 0.00042737621786019986,
+      "max_gap": 0.006212239557106978,
+      "rmse": 0.004684664911299739,
+      "max_abs_error": 0.00868278427366237,
+      "selected_k": [
+        256,
+        256,
+        2048,
+        512,
+        256,
+        2048,
+        512,
+        256,
+        2048
+      ]
+    },
+    {
+      "metric": "kl",
+      "n_train": 16384,
+      "method": "ba",
+      "mean_gap": 0.0024199273359162593,
+      "between_repetition_se": 0.0002798093577947227,
+      "max_gap": 0.00488666806581903,
+      "rmse": 0.003946880666216243,
+      "max_abs_error": 0.008603068172601813
+    },
+    {
+      "metric": "kl",
+      "n_train": 65536,
+      "method": "kernel",
+      "mean_gap": 0.0020904677531678128,
+      "between_repetition_se": 0.00015798624325638654,
+      "max_gap": 0.0031778048612542227,
+      "rmse": 0.003649834822442407,
+      "max_abs_error": 0.006199675384308323,
+      "selected_k": [
+        512,
+        256,
+        2048,
+        1024,
+        1024,
+        2048,
+        1024,
+        512,
+        2048
+      ]
+    },
+    {
+      "metric": "kl",
+      "n_train": 65536,
+      "method": "ba",
+      "mean_gap": 0.0013241873795558224,
+      "between_repetition_se": 0.00020193955767603086,
+      "max_gap": 0.0027467317489948267,
+      "rmse": 0.002981236408173789,
+      "max_abs_error": 0.004701996338017933
+    }
+  ],
+  "paper_numbers": {
+    "16384": {
+      "largest_mean_gap": {
+        "value": 0.003664903583038183,
+        "metric": "kl",
+        "method": "kernel"
+      },
+      "largest_single_gap": {
+        "value": 0.006212239557106978,
+        "metric": "kl",
+        "method": "kernel"
+      },
+      "max_abs_error": {
+        "value": 0.00868278427366237,
+        "method": "kernel",
+        "metric": "kl",
+        "repetition": 2,
+        "angle": 0.0,
+        "n_train": 16384
+      }
+    },
+    "65536": {
+      "largest_mean_gap": {
+        "value": 0.0020904677531678128,
+        "metric": "kl",
+        "method": "kernel"
+      },
+      "largest_single_gap": {
+        "value": 0.0031778048612542227,
+        "metric": "kl",
+        "method": "kernel"
+      },
+      "max_abs_error": {
+        "value": 0.006199675384308323,
+        "method": "kernel",
+        "metric": "kl",
+        "repetition": 2,
+        "angle": 0.5,
+        "n_train": 65536
+      }
+    }
+  },
+  "reference_refinement_max": 1.271601558494595e-07,
+  "settings": {
+    "base_seed": 982417,
+    "angles": [
+      0.0,
+      0.5,
+      1.5707963267948966
+    ],
+    "metrics": [
+      "signed",
+      "kl"
+    ],
+    "pools": {
+      "train": 65536,
+      "tune": 4096,
+      "eval": 65536
+    },
+    "training_sizes": [
+      16384,
+      65536
+    ],
+    "k_grid": [
+      32,
+      64,
+      128,
+      256,
+      512,
+      1024,
+      2048
+    ],
+    "ba": {
+      "components": 12,
+      "hidden": 32,
+      "epochs": 400,
+      "batch_size": 512,
+      "lr": 0.002,
+      "min_std": 0.001,
+      "threads": 1,
+      "patience": 60
+    },
+    "kl_quadrature_order": 1024,
+    "marginal": "exact Gaussian"
+  }
+}
